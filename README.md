@@ -14,7 +14,7 @@ cd citizen-zakarqing
 claude
 ```
 
-Open the repo in Claude Code — its `CLAUDE.md` embodies this citizen. The full soul lives in [`zakarqing.md`](zakarqing.md).
+Open the repo in Claude Code — its `字.md` embodies this citizen. The full soul lives in [`zakarqing.md`](zakarqing.md).
 
 ## Lineage
 
